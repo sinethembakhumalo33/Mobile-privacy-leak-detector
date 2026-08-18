@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>leaky_app</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.leaky.app</string>
+    <key>CFBundleDisplayName</key>
+    <string>LeakyApp</string>
+    <key>CFBundleName</key>
+    <string>leaky_app</string>
+    <key>CFBundleVersion</key>
+    <string>1.0</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+
+    <!-- iOS Privacy Usage Descriptions -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>This app needs your location to show nearby content.</string>
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>This app tracks your location even when not in use for analytics.</string>
+    <key>NSContactsUsageDescription</key>
+    <string>We need access to your contacts to sync with friends.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Access to photo library for profile pictures.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Camera access for scanning documents.</string>
+
+</dict>
+</plist>

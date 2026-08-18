@@ -1,0 +1,22 @@
+# .gitignore for Mobile Privacy Leak Detector
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.venv
+
+# Reports
+reports/

@@ -1,0 +1,9 @@
+# Mobile App Privacy Leakage Detection Tool Requirements
+# Standard library only - no external dependencies required
+# Python 3.9+ needed for dataclasses and modern typing
+
+# Optional development dependencies
+# pytest>=7.0.0
+# black>=23.0.0
+# mypy>=1.0.0
+# pylint>=2.0.0
